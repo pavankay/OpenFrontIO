@@ -83,6 +83,7 @@ export enum GameMapType {
   Labyrinth = "Labyrinth", // map-generator/assets/maps/labyrinth/info.json
   LasVegasStrip = "Las Vegas Strip", // map-generator/assets/maps/lasvegasstrip/info.json
   Lemnos = "Lemnos", // map-generator/assets/maps/lemnos/info.json
+  Leonida = "Leonida Keys (GTA VI)", // map-generator/assets/maps/leonida/info.json
   Levant = "Levant", // map-generator/assets/maps/levant/info.json
   Lisbon = "Lisbon", // map-generator/assets/maps/lisbon/info.json
   London = "London", // map-generator/assets/maps/london/info.json
@@ -1869,6 +1870,16 @@ export const maps: readonly MapInfo[] = [
     themes: ["europe"],
     author: "bijx",
     location: { lat: 39.9, lon: 25.2 },
+  },
+  {
+    id: "Leonida",
+    type: GameMapType.Leonida,
+    translationKey: "map.leonida",
+    categories: ["fictional", "north_america"],
+    defaultNationCount: 69,
+    themes: ["north_america"],
+    author: "aj",
+    descriptionKey: "map_description.leonida",
   },
   {
     id: "Levant",

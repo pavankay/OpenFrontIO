@@ -1,0 +1,399 @@
+{
+  "$schema": "../../../info.schema.json",
+  "id": "Leonida",
+  "name": "Leonida Keys (GTA VI)",
+  "translation_key": "map.leonida",
+  "categories": ["fictional", "north_america"],
+  "author": "aj",
+  "description": "Fan map of the state of Leonida from Grand Theft Auto VI, traced from Rockstar's official Leonida map. Hold the Mount Kalaga highlands, fight through Vice City and the Grassrivers swamps, and island-hop the Leonida Keys down to Mile Zero Air Station.",
+  "themes": ["north_america"],
+  "nations": [
+    {
+      "coordinates": [1137, 213],
+      "name": "Hyde Island",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [916, 290],
+      "name": "Bonanza",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1007, 251],
+      "name": "Saint Attaway Islands",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1301, 273],
+      "name": "Frampton Islands",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [672, 336],
+      "name": "Featherstone Islands",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1000, 368],
+      "name": "Moreau",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1292, 410],
+      "name": "East Lummox County",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [672, 546],
+      "name": "Grayson",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [956, 578],
+      "name": "Mount Kalaga",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1344, 584],
+      "name": "Millport",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1623, 647],
+      "name": "Little Hardin Island",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [344, 686],
+      "name": "Zephyr Islands",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [336, 815],
+      "name": "Draper Island",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [693, 798],
+      "name": "Manifest Canyon",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [941, 746],
+      "name": "North Kelly County",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1428, 693],
+      "name": "Richard Barebone State Park",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1539, 886],
+      "name": "Waning Sands",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1631, 942],
+      "name": "Vinewood Beach",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [452, 1004],
+      "name": "Port Gellhorn",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [344, 1096],
+      "name": "Wild Hog Point",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [823, 956],
+      "name": "Frogswater",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1094, 1000],
+      "name": "Ambrosia",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1344, 1130],
+      "name": "Belville",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [777, 1130],
+      "name": "Kelly County",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [60, 1127],
+      "name": "Sandbars",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [193, 1269],
+      "name": "Crude Islands",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [603, 1298],
+      "name": "Gellhorn",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [861, 1214],
+      "name": "Emerald Springs",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [914, 1382],
+      "name": "Buckskin Swamp",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1218, 1256],
+      "name": "South Leonard County",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1623, 1198],
+      "name": "Leaf Links",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1777, 1285],
+      "name": "Washington Beach",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1512, 1256],
+      "name": "Decor District",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1502, 1306],
+      "name": "Stockyard",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1396, 1357],
+      "name": "La Perle",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1486, 1384],
+      "name": "Bayside",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1812, 1438],
+      "name": "Vice Beach",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1606, 1373],
+      "name": "Rialto Islands",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1334, 1466],
+      "name": "Rockridge",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1370, 1539],
+      "name": "Vice City",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1348, 1586],
+      "name": "Little Cuba",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1449, 1590],
+      "name": "Downtown",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1655, 1516],
+      "name": "Starfish Island",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1701, 1659],
+      "name": "Port Vice City",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [447, 1564],
+      "name": "Capri",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [174, 1638],
+      "name": "Belpoint",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1117, 1705],
+      "name": "VCIA",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1382, 1789],
+      "name": "Tequesta",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1844, 1785],
+      "name": "Dalton Island",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1680, 1890],
+      "name": "Gloriana Key",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1516, 1942],
+      "name": "Catalan Key",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [830, 1747],
+      "name": "Breakwater Quarry",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [760, 1880],
+      "name": "Big Pine",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [546, 1949],
+      "name": "Bobcat Key",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [840, 2012],
+      "name": "Grassrivers",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [805, 2146],
+      "name": "Watson Bay",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1109, 2087],
+      "name": "Hamlet",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1010, 2257],
+      "name": "Pelican Valley",
+      "flag": "Florida"
+    },
+    {
+      "coordinates": [1361, 1934],
+      "name": "Peacock Bay",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1250, 2062],
+      "name": "South Vice-Dale",
+      "flag": "Miami"
+    },
+    {
+      "coordinates": [1375, 2263],
+      "name": "Corsair Key",
+      "flag": "Republic of Pirates"
+    },
+    {
+      "coordinates": [1253, 2355],
+      "name": "Shoeless Keys",
+      "flag": "Republic of Pirates"
+    },
+    {
+      "coordinates": [1126, 2575],
+      "name": "Key Lento",
+      "flag": "Republic of Pirates"
+    },
+    {
+      "coordinates": [840, 2667],
+      "name": "Maroon Key",
+      "flag": "Republic of Pirates"
+    },
+    {
+      "coordinates": [836, 2766],
+      "name": "Abismo Key",
+      "flag": "Republic of Pirates"
+    },
+    {
+      "coordinates": [647, 2620],
+      "name": "Permit Keys",
+      "flag": "Republic of Pirates"
+    },
+    {
+      "coordinates": [536, 2638],
+      "name": "Southwind",
+      "flag": "Republic of Pirates"
+    },
+    {
+      "coordinates": [420, 2698],
+      "name": "Mile Zero Air Station",
+      "flag": "us"
+    },
+    {
+      "coordinates": [295, 2575],
+      "name": "Riquezas Keys",
+      "flag": "Republic of Pirates"
+    }
+  ],
+  "teamGameSpawnAreas": {
+    "2": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 952,
+        "height": 2876
+      },
+      {
+        "x": 1072,
+        "y": 0,
+        "width": 944,
+        "height": 2876
+      }
+    ],
+    "4": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 952,
+        "height": 1249
+      },
+      {
+        "x": 0,
+        "y": 1369,
+        "width": 952,
+        "height": 1507
+      },
+      {
+        "x": 1072,
+        "y": 0,
+        "width": 944,
+        "height": 1249
+      },
+      {
+        "x": 1072,
+        "y": 1369,
+        "width": 944,
+        "height": 1507
+      }
+    ]
+  }
+}

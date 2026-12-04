@@ -45,6 +45,11 @@ License: (https://docs.sentinel-hub.com/api/latest/static/files/data/dem/resourc
 Elevation data from [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (Mapzen/Tilezen), used for the Paris map.
 Source attribution: [tilezen/joerd attribution](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)
 
+### Leonida Keys (GTA VI)
+
+The Leonida Keys (GTA VI) map is a non-commercial fan map traced from the official Leonida map artwork that Rockstar Games released for Grand Theft Auto VI.
+Grand Theft Auto, Leonida and related names are trademarks of Take-Two Interactive Software, Inc. This map is not affiliated with or endorsed by Rockstar Games or Take-Two.
+
 ### Topographic Map
 
 [New Jersey Topographic Map](https://en-gb.topographic-map.com/map-b8knh/New-Jersey/)
