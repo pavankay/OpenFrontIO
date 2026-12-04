@@ -1,0 +1,639 @@
+{
+  "$schema": "../../../info.schema.json",
+  "id": "Washington",
+  "name": "Washington",
+  "translation_key": "map.washington",
+  "categories": [
+    "north_america"
+  ],
+  "author": "aj",
+  "location": {
+    "lat": 47.4,
+    "lon": -120.5
+  },
+  "description": "Washington, the Evergreen State, on the Pacific coast of the United States. The Cascade Range splits the rainy west, with Puget Sound, the San Juan Islands and the Olympic Peninsula, from the dry Columbia Plateau in the east. The Columbia and Snake rivers and the I-5, I-90 and I-82 canals cut the state into pieces. Major cities include Seattle, Spokane, Tacoma and Vancouver.",
+  "themes": [
+    "north_america",
+    "western"
+  ],
+  "nations": [
+    {
+      "coordinates": [
+        840,
+        694
+      ],
+      "flag": "Washington",
+      "name": "Seattle"
+    },
+    {
+      "coordinates": [
+        2384,
+        668
+      ],
+      "flag": "Washington",
+      "name": "Spokane"
+    },
+    {
+      "coordinates": [
+        806,
+        854
+      ],
+      "flag": "Washington",
+      "name": "Tacoma"
+    },
+    {
+      "coordinates": [
+        732,
+        1608
+      ],
+      "flag": "Washington",
+      "name": "Vancouver"
+    },
+    {
+      "coordinates": [
+        884,
+        688
+      ],
+      "flag": "Washington",
+      "name": "Bellevue"
+    },
+    {
+      "coordinates": [
+        873,
+        796
+      ],
+      "flag": "Washington",
+      "name": "Kent"
+    },
+    {
+      "coordinates": [
+        878,
+        519
+      ],
+      "flag": "Washington",
+      "name": "Everett"
+    },
+    {
+      "coordinates": [
+        881,
+        751
+      ],
+      "flag": "Washington",
+      "name": "Renton"
+    },
+    {
+      "coordinates": [
+        2438,
+        668
+      ],
+      "flag": "Washington",
+      "name": "Spokane Valley"
+    },
+    {
+      "coordinates": [
+        838,
+        828
+      ],
+      "flag": "Washington",
+      "name": "Federal Way"
+    },
+    {
+      "coordinates": [
+        1414,
+        1158
+      ],
+      "flag": "Washington",
+      "name": "Yakima"
+    },
+    {
+      "coordinates": [
+        880,
+        659
+      ],
+      "flag": "Washington",
+      "name": "Kirkland"
+    },
+    {
+      "coordinates": [
+        794,
+        160
+      ],
+      "flag": "Washington",
+      "name": "Bellingham"
+    },
+    {
+      "coordinates": [
+        872,
+        830
+      ],
+      "flag": "Washington",
+      "name": "Auburn"
+    },
+    {
+      "coordinates": [
+        1853,
+        1340
+      ],
+      "flag": "Washington",
+      "name": "Kennewick"
+    },
+    {
+      "coordinates": [
+        1861,
+        1330
+      ],
+      "flag": "Washington",
+      "name": "Pasco"
+    },
+    {
+      "coordinates": [
+        906,
+        663
+      ],
+      "flag": "Washington",
+      "name": "Redmond"
+    },
+    {
+      "coordinates": [
+        889,
+        485
+      ],
+      "flag": "Washington",
+      "name": "Marysville"
+    },
+    {
+      "coordinates": [
+        932,
+        694
+      ],
+      "flag": "Washington",
+      "name": "Sammamish"
+    },
+    {
+      "coordinates": [
+        782,
+        893
+      ],
+      "flag": "Washington",
+      "name": "Lakewood"
+    },
+    {
+      "coordinates": [
+        1804,
+        1307
+      ],
+      "flag": "Washington",
+      "name": "Richland"
+    },
+    {
+      "coordinates": [
+        837,
+        622
+      ],
+      "flag": "Washington",
+      "name": "Shoreline"
+    },
+    {
+      "coordinates": [
+        663,
+        952
+      ],
+      "flag": "Washington",
+      "name": "Olympia"
+    },
+    {
+      "coordinates": [
+        691,
+        961
+      ],
+      "flag": "Washington",
+      "name": "Lacey"
+    },
+    {
+      "coordinates": [
+        880,
+        620
+      ],
+      "flag": "Washington",
+      "name": "Bothell"
+    },
+    {
+      "coordinates": [
+        826,
+        597
+      ],
+      "flag": "Washington",
+      "name": "Edmonds"
+    },
+    {
+      "coordinates": [
+        853,
+        887
+      ],
+      "flag": "Washington",
+      "name": "Puyallup"
+    },
+    {
+      "coordinates": [
+        748,
+        711
+      ],
+      "flag": "Washington",
+      "name": "Bremerton"
+    },
+    {
+      "coordinates": [
+        849,
+        589
+      ],
+      "flag": "Washington",
+      "name": "Lynnwood"
+    },
+    {
+      "coordinates": [
+        931,
+        725
+      ],
+      "flag": "Washington",
+      "name": "Issaquah"
+    },
+    {
+      "coordinates": [
+        650,
+        1373
+      ],
+      "flag": "Washington",
+      "name": "Longview"
+    },
+    {
+      "coordinates": [
+        1477,
+        777
+      ],
+      "flag": "Washington",
+      "name": "Wenatchee"
+    },
+    {
+      "coordinates": [
+        842,
+        315
+      ],
+      "flag": "Washington",
+      "name": "Mount Vernon"
+    },
+    {
+      "coordinates": [
+        2099,
+        1406
+      ],
+      "flag": "Washington",
+      "name": "Walla Walla"
+    },
+    {
+      "coordinates": [
+        2464,
+        1098
+      ],
+      "flag": "Washington",
+      "name": "Pullman"
+    },
+    {
+      "coordinates": [
+        1803,
+        913
+      ],
+      "flag": "Washington",
+      "name": "Moses Lake"
+    },
+    {
+      "coordinates": [
+        494,
+        455
+      ],
+      "flag": "Washington",
+      "name": "Port Angeles"
+    },
+    {
+      "coordinates": [
+        1403,
+        974
+      ],
+      "flag": "Washington",
+      "name": "Ellensburg"
+    },
+    {
+      "coordinates": [
+        742,
+        374
+      ],
+      "flag": "Washington",
+      "name": "Oak Harbor"
+    },
+    {
+      "coordinates": [
+        752,
+        270
+      ],
+      "flag": "Washington",
+      "name": "Anacortes"
+    },
+    {
+      "coordinates": [
+        373,
+        984
+      ],
+      "flag": "Washington",
+      "name": "Aberdeen"
+    },
+    {
+      "coordinates": [
+        642,
+        1103
+      ],
+      "flag": "Washington",
+      "name": "Centralia"
+    },
+    {
+      "coordinates": [
+        818,
+        1628
+      ],
+      "flag": "Washington",
+      "name": "Camas"
+    },
+    {
+      "coordinates": [
+        744,
+        727
+      ],
+      "flag": "Washington",
+      "name": "Port Orchard"
+    },
+    {
+      "coordinates": [
+        760,
+        822
+      ],
+      "flag": "Washington",
+      "name": "Gig Harbor"
+    },
+    {
+      "coordinates": [
+        1753,
+        75
+      ],
+      "flag": "Washington",
+      "name": "Oroville"
+    },
+    {
+      "coordinates": [
+        2235,
+        256
+      ],
+      "flag": "Washington",
+      "name": "Colville"
+    },
+    {
+      "coordinates": [
+        1316,
+        1520
+      ],
+      "flag": "Washington",
+      "name": "Goldendale"
+    },
+    {
+      "coordinates": [
+        193,
+        532
+      ],
+      "flag": "Washington",
+      "name": "Forks"
+    },
+    {
+      "coordinates": [
+        298,
+        1273
+      ],
+      "flag": "Washington",
+      "name": "Long Beach"
+    },
+    {
+      "coordinates": [
+        1706,
+        342
+      ],
+      "flag": "Washington",
+      "name": "Okanogan"
+    },
+    {
+      "coordinates": [
+        2507,
+        426
+      ],
+      "flag": "Washington",
+      "name": "Newport"
+    },
+    {
+      "coordinates": [
+        2158,
+        670
+      ],
+      "flag": "Washington",
+      "name": "Davenport"
+    },
+    {
+      "coordinates": [
+        1571,
+        1286
+      ],
+      "flag": "Washington",
+      "name": "Sunnyside"
+    },
+    {
+      "coordinates": [
+        982,
+        1578
+      ],
+      "flag": "Washington",
+      "name": "Stevenson"
+    },
+    {
+      "coordinates": [
+        1621,
+        864
+      ],
+      "flag": "Washington",
+      "name": "Quincy"
+    },
+    {
+      "coordinates": [
+        2214,
+        1287
+      ],
+      "flag": "Washington",
+      "name": "Dayton"
+    },
+    {
+      "coordinates": [
+        1279,
+        882
+      ],
+      "flag": "Washington",
+      "name": "Cle Elum"
+    },
+    {
+      "coordinates": [
+        2506,
+        1244
+      ],
+      "flag": "Washington",
+      "name": "Clarkston"
+    },
+    {
+      "coordinates": [
+        1837,
+        1054
+      ],
+      "flag": "Washington",
+      "name": "Othello"
+    },
+    {
+      "coordinates": [
+        2295,
+        381
+      ],
+      "flag": "Washington",
+      "name": "Chewelah"
+    },
+    {
+      "coordinates": [
+        2370,
+        531
+      ],
+      "flag": "Washington",
+      "name": "Deer Park"
+    },
+    {
+      "coordinates": [
+        1367,
+        696
+      ],
+      "flag": "Washington",
+      "name": "Leavenworth"
+    },
+    {
+      "coordinates": [
+        709,
+        1482
+      ],
+      "flag": "Washington",
+      "name": "Woodland"
+    },
+    {
+      "coordinates": [
+        595,
+        470
+      ],
+      "flag": "Washington",
+      "name": "Sequim"
+    },
+    {
+      "coordinates": [
+        1716,
+        826
+      ],
+      "flag": "Washington",
+      "name": "Ephrata"
+    },
+    {
+      "coordinates": [
+        598,
+        873
+      ],
+      "flag": "Washington",
+      "name": "Shelton"
+    },
+    {
+      "coordinates": [
+        1478,
+        1262
+      ],
+      "flag": "Washington",
+      "name": "Toppenish"
+    },
+    {
+      "coordinates": [
+        1648,
+        1341
+      ],
+      "flag": "Washington",
+      "name": "Prosser"
+    },
+    {
+      "coordinates": [
+        2338,
+        746
+      ],
+      "flag": "Washington",
+      "name": "Cheney"
+    },
+    {
+      "coordinates": [
+        2406,
+        1029
+      ],
+      "flag": "Washington",
+      "name": "Colfax"
+    },
+    {
+      "coordinates": [
+        702,
+        455
+      ],
+      "flag": "Washington",
+      "name": "Port Townsend"
+    }
+  ],
+  "teamGameSpawnAreas": {
+    "2": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1220,
+        "height": 1692
+      },
+      {
+        "x": 1300,
+        "y": 0,
+        "width": 1300,
+        "height": 1692
+      }
+    ],
+    "4": [
+      {
+        "x": 0,
+        "y": 0,
+        "width": 1220,
+        "height": 794
+      },
+      {
+        "x": 1300,
+        "y": 0,
+        "width": 1300,
+        "height": 794
+      },
+      {
+        "x": 0,
+        "y": 874,
+        "width": 1220,
+        "height": 818
+      },
+      {
+        "x": 1300,
+        "y": 874,
+        "width": 1300,
+        "height": 818
+      }
+    ]
+  }
+}

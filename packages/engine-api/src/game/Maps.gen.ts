@@ -147,6 +147,7 @@ export enum GameMapType {
   Venice = "Venice", // map-generator/assets/maps/venice/info.json
   Vietnam = "Vietnam", // map-generator/assets/maps/vietnam/info.json
   WarshipWarship = "Warship Warship", // map-generator/assets/maps/warshipwarship/info.json
+  Washington = "Washington", // map-generator/assets/maps/washington/info.json
   WhiteSea = "White Sea", // map-generator/assets/maps/whitesea/info.json
   World = "World", // map-generator/assets/maps/world/info.json
   World10000 = "World 10000", // map-generator/assets/maps/world10000/info.json
@@ -2874,6 +2875,17 @@ export const maps: readonly MapInfo[] = [
     defaultNationCount: 10,
     author: "crunchybbb",
     descriptionKey: "map_description.warshipwarship",
+  },
+  {
+    id: "Washington",
+    type: GameMapType.Washington,
+    translationKey: "map.washington",
+    categories: ["north_america"],
+    defaultNationCount: 72,
+    themes: ["north_america", "western"],
+    author: "aj",
+    descriptionKey: "map_description.washington",
+    location: { lat: 47.4, lon: -120.5 },
   },
   {
     id: "WhiteSea",
